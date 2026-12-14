@@ -1,0 +1,4 @@
+method,forward_passes_per_intervention,total_forward_passes,xai_overhead_s_per_intervention,total_corpus_time_s,total_corpus_time_hours,speedup_vs_xhel,consistency
+LIME,500,2659500,0.8401,4468.4919,1.24124775,202.69231340928576,Stochastic
+KernelSHAP,1000,5319000,1.6802,8936.9838,2.4824955,405.3846268185715,Stochastic
+XHEL,1,5319,0.00035242846399679135,22.045689700004004,0.006123802694445557,1.0,Deterministic

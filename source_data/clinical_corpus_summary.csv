@@ -1,0 +1,10 @@
+metric,value,comment
+conversations,42,Total de-identified consultations
+interventions,5319,Total conversational interventions
+doctor_interventions,2637,role_mapping=doctor
+patient_interventions,2638,role_mapping=patient
+companion_interventions,44,role_mapping=companion
+phase_1_interventions,438,Initial emotional state
+phase_2_interventions,874,Explaining condition & history
+phase_3_interventions,3442,Treatment & lifestyle alternatives
+phase_4_interventions,565,Final emotional state

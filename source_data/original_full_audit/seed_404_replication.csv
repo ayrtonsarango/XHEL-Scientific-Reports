@@ -1,0 +1,5 @@
+model,split,decisions,original_positive,rerun_positive,exact_array,max_logit_difference,label_mismatches
+encoder,va_zf,7469,0,0,True,0.0,0
+encoder,te_zf,31394,0,0,True,0.0,0
+xhel,va_zf,7469,180,180,True,0.0,0
+xhel,te_zf,31394,753,753,True,0.0,0
